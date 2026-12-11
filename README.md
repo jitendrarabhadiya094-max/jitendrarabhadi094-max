@@ -1,12 +1,12 @@
 # 🟢 GUJJU CYBERX
  
-### `> CYBERSECURITY LEARNER | ETHICAL HACKING | PYTHON`
+### CYBERSECURITY LEARNER | ETHICAL HACKING | PYTHON
  
    Typing SVG 
  
 ***
  
-## 🟢 `whoami`
+## 🟢 whoami
  
 Hello! I'm **Jitendra**, a Cybersecurity Learner passionate about technology, networking, and ethical hacking.
  
@@ -22,26 +22,19 @@ Hello! I'm **Jitendra**, a Cybersecurity Learner passionate about technology, ne
  
 ***
  
-## 🛠️ `Tech Stack & Tools`
+## 🛠️ Tech Stack &amp; Tools
  
-
-|Category|Technologies|
-|---|---|
-|Operating Systems|Kali Linux, Windows 11|
-|Programming|Python|
-|Networking|TCP/IP, DNS, VPN, Proxy|
-|Security Tools|Nmap, Wireshark, Burp Suite|
-|Development|Git, GitHub, Flask|
+                         
  
 ***
  
-## 🚀 `My Projects`
+## 🚀 My Projects
  
 ### 1. Phishing URL Detector
  
 - Python-based command-line security tool.
 - Detects suspicious URL indicators.
-- Calculates a heuristic risk score.
+- Calculates heuristic risk scores.
 - Generates JSON reports and security logs.
 - Includes automated unit tests.
 
@@ -50,9 +43,9 @@ Hello! I'm **Jitendra**, a Cybersecurity Learner passionate about technology, ne
  
 ### 2. NetShield – Network Security Scanner
  
-- Learning project focused on network security scanning.
-- Python and Flask-based development.
-- Exploring network scanning and security reporting.
+- Python and Flask-based learning project.
+- Exploring network scanning.
+- Learning security reporting.
 
  
 ### 3. Cybersecurity Lab Practice
@@ -64,7 +57,7 @@ Hello! I'm **Jitendra**, a Cybersecurity Learner passionate about technology, ne
  
 ***
  
-## 📚 `Currently Learning`
+## 📚 Currently Learning
  
 - Linux Commands and Administration
 - Computer Networking Fundamentals
@@ -77,20 +70,20 @@ Hello! I'm **Jitendra**, a Cybersecurity Learner passionate about technology, ne
  
 ***
  
-## 📊 `GitHub Stats`
+## 📊 GitHub Statistics
  
        
  
-***
- 
-## 🌐 `Connect With Me`
- 
-- GitHub: [@jitendrarabhadi094-max](https://github.com/jitendrarabhadi094-max)
-
+    
  
 ***
  
-       
+## 🌐 Connect With Me
  
-   **「 LEARN • PRACTICE • BUILD • SECURE 」**   
-  *Welcome to GUJJU CYBERX 🟢*
+    
+ 
+***
+ 
+### 🟢 LEARN • PRACTICE • BUILD • SECURE
+ 
+Welcome to GUJJU CYBERX 🚀
